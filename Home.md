@@ -1,0 +1,2 @@
+
+Mas como nem tudo é bom demais para ser verdade a <a href="http://www.viacrilico.com.br/blog/acrilico">Viacrílico</a> é uma material similar ao plástico e é altamente inflamável, porém esse detalhe é pouco lembrado na hora decorarmos nossa cozinha ou colocar qualquer tipo de móvel de acrílico ou qualquer outro material perto de coisas que produzem fogo. Um exemplo disso é deixar um copo de acrílico sob a lareira, ou deixa um prato de acrílico em cima do fogão. Nessas duas situações podemos causar grandes acidentes e até colocar fogo na casa inteira. 
